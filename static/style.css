@@ -1653,3 +1653,14 @@ button:focus-visible {
     outline: 3px solid var(--accent);
     outline-offset: 5px;
 }
+
+
+/* CAC registration number */
+.cac-registration {
+    color: #d6b978;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
